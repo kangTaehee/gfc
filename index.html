@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>삼성생명 GFC 기업재무컨설턴트 채용</title>
+  <meta property="og:url" content="http://webtle.net">
+  <meta property="og:title" content="삼성생명 GFC 기업재무컨설턴트 채용">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="http://webtle.net/ogimg2.png">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="420">
+  <meta property="og:description" content="중년퇴직자·명퇴자 환영! 삼성생명 GFC 기업재무컨설턴트. 교육 10일 합격 시 100만원 지급. 상형준 팀장 010-4679-4072">
+  <meta name="description" content="중년퇴직자·명퇴자 환영! 삼성생명 GFC 기업재무컨설턴트. 교육 10일 합격 시 100만원 지급. 상형준 팀장 010-4679-4072">
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy: #003087;
+      --blue: #0054a6;
+      --light-blue: #e8f0fb;
+      --gold: #c9952a;
+      --gold-light: #f5e4b3;
+      --white: #ffffff;
+      --gray: #f5f7fa;
+      --text: #1a1a2e;
+      --muted: #555;
+    }
+
+    body {
+      font-family: 'Pretendard','Apple SD Gothic Neo', 'Malgun Gothic', '맑은 고딕', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.6;
+      padding-bottom: 80px;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(145deg, #001e5a 0%, #003087 50%, #0054a6 100%);
+      color: white;
+      text-align: center;
+      padding: 48px 20px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 200px; height: 200px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -40px; left: -40px;
+      width: 150px; height: 150px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 50%;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--gold);
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 5px 16px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: 28px;
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 12px;
+      word-break: keep-all;
+    }
+    .hero h1 span { color: #ffd166; }
+    .hero-sub {
+      font-size: 15px;
+      opacity: 0.9;
+      margin-bottom: 28px;
+      word-break: keep-all;
+    }
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+    .hero-tag {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: white;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+
+    /* ── CONTACT HERO CARD ── */
+    .contact-hero {
+      margin: 0 20px;
+      transform: translateY(-28px);
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(0,48,135,0.18);
+      overflow: hidden;
+    }
+    .contact-hero-top {
+      background: linear-gradient(90deg, var(--gold) 0%, #e5a820 100%);
+      padding: 10px 20px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: white;
+      letter-spacing: 0.5px;
+    }
+    .contact-hero-body {
+      padding: 24px 20px 20px;
+      text-align: center;
+    }
+    .contact-name-main {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .contact-person-main {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .contact-person-main span {
+      color: var(--gold);
+    }
+    .phone-main {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .phone-number-main {
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: -0.5px;
+    }
+    .btn-call-main {
+      display: block;
+      width: 100%;
+      background: linear-gradient(90deg, #003087, #0054a6);
+      color: white;
+      text-decoration: none;
+      padding: 16px;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+      transition: opacity 0.2s;
+    }
+    .btn-call-main:active { opacity: 0.85; }
+    .btn-call-main .icon { margin-right: 8px; font-size: 20px; }
+    .btn-kakao {
+      display: block;
+      width: 100%;
+      background: #FEE500;
+      color: #3c1e1e;
+      text-decoration: none;
+      padding: 13px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+      transition: opacity 0.2s;
+    }
+    .btn-kakao:active { opacity: 0.85; }
+    .btn-insta {
+      display: block;
+      width: 100%;
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: white;
+      text-decoration: none;
+      padding: 13px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+      margin-top: 10px;
+      transition: opacity 0.2s;
+    }
+    .btn-insta:active { opacity: 0.85; }
+    .kakao-id {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    /* ── SECTION ── */
+    section {
+      padding: 32px 20px;
+    }
+    section:nth-child(even) { background: var(--gray); }
+    .section-title {
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--navy);
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 3px solid var(--blue);
+      word-break: keep-all;
+    }
+    .section-title small {
+      display: block;
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* ── BENEFITS ── */
+    .benefit-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .benefit-card {
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      border-left: 4px solid var(--blue);
+    }
+    .benefit-card.gold { border-left-color: var(--gold); }
+    .benefit-icon {
+      font-size: 32px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .benefit-card h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .benefit-card p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+      word-break: keep-all;
+    }
+    .benefit-amount {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    /* ── WHO ── */
+    .who-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .who-card {
+      background: white;
+      border-radius: 14px;
+      padding: 18px 14px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    }
+    .who-card .icon { font-size: 28px; margin-bottom: 8px; }
+    .who-card h3 { font-size: 14px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .who-card p { font-size: 12px; color: var(--muted); line-height: 1.4; }
+    .age-banner {
+      background: linear-gradient(90deg, var(--navy), var(--blue));
+      color: white;
+      border-radius: 14px;
+      padding: 18px 20px;
+      text-align: center;
+    }
+    .age-banner h3 { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+    .age-banner p { font-size: 14px; opacity: 0.9; line-height: 1.5; }
+    .age-banner strong { color: #ffd166; font-size: 18px; }
+
+    /* ── SERVICES ── */
+    .service-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    .service-item {
+      background: white;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-bottom: 1px solid #eef0f5;
+    }
+    .service-item:last-child { border-bottom: none; }
+    .service-num {
+      width: 28px; height: 28px;
+      background: var(--light-blue);
+      color: var(--blue);
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .service-item span { font-size: 15px; font-weight: 600; color: var(--text); word-break: keep-all; }
+
+    /* ── PROCESS ── */
+    .process-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      position: relative;
+    }
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      left: 23px; top: 24px; bottom: 24px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--blue), var(--gold));
+    }
+    .process-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 0 0 24px;
+    }
+    .step-circle {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: white;
+      font-size: 16px;
+      font-weight: 900;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 2px 10px rgba(0,48,135,0.3);
+    }
+    .step-circle.gold { background: var(--gold); }
+    .step-content { padding-top: 10px; }
+    .step-content h3 { font-size: 16px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .step-content p { font-size: 14px; color: var(--muted); word-break: keep-all; }
+
+    /* ── QUOTE ── */
+    .quote-box {
+      background: linear-gradient(135deg, #001e5a, #003087);
+      border-radius: 16px;
+      padding: 28px 24px;
+      color: white;
+      text-align: center;
+    }
+    .quote-box .quote-mark { font-size: 40px; color: var(--gold); line-height: 1; margin-bottom: 12px; }
+    .quote-box p {
+      font-size: 16px;
+      line-height: 1.8;
+      word-break: keep-all;
+      font-weight: 500;
+    }
+    .quote-box strong { color: #ffd166; }
+
+    /* ── CONTACT SECTION ── */
+    .contact-section {
+      background: linear-gradient(145deg, #001e5a, #003087) !important;
+      color: white;
+    }
+    .contact-section .section-title {
+      color: white;
+      border-bottom-color: var(--gold);
+    }
+    .contact-section .section-title small { color: rgba(255,255,255,0.7); }
+
+    .contact-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .contact-card {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 16px;
+      padding: 22px 20px;
+      backdrop-filter: blur(4px);
+    }
+    .contact-card.primary {
+      background: white;
+      border: none;
+    }
+    .contact-card.primary .contact-card-name { color: var(--muted); }
+    .contact-card.primary .contact-card-person { color: var(--navy); }
+    .contact-card.primary .contact-card-phone { color: var(--navy); }
+
+    .contact-card-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .contact-avatar {
+      width: 52px; height: 52px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue), var(--navy));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .contact-card.primary .contact-avatar {
+      background: linear-gradient(135deg, var(--gold), #e5a820);
+    }
+    .contact-card-name { font-size: 12px; color: rgba(255,255,255,0.7); margin-bottom: 2px; }
+    .contact-card-person { font-size: 20px; font-weight: 900; color: white; }
+    .contact-card-person span { font-size: 14px; font-weight: 400; }
+    .contact-card-phone {
+      font-size: 26px;
+      font-weight: 900;
+      color: white;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+    .btn-call-card {
+      display: block;
+      background: var(--gold);
+      color: white;
+      text-decoration: none;
+      padding: 13px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+    }
+    .contact-card.primary .btn-call-card {
+      background: linear-gradient(90deg, var(--navy), var(--blue));
+    }
+    .contact-highlight-label {
+      display: inline-block;
+      background: var(--gold);
+      color: white;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── FIXED BOTTOM BAR ── */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: white;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.12);
+      padding: 10px 16px 12px;
+      z-index: 1000;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .bottom-bar-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .bottom-bar-label { font-size: 11px; color: var(--muted); }
+    .bottom-bar-name { font-size: 13px; font-weight: 800; color: var(--navy); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bottom-bar-btn {
+      background: linear-gradient(90deg, var(--navy), var(--blue));
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 800;
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ── SAMSUNG LOGO BAR ── */
+    .logo-bar {
+      background: var(--navy);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-text-main {
+      font-size: 17px;
+      font-weight: 900;
+      color: white;
+      letter-spacing: -0.3px;
+    }
+    .logo-text-sub {
+      font-size: 11px;
+      color: rgba(255,255,255,0.65);
+      margin-top: 1px;
+    }
+    .logo-divider {
+      width: 1px; height: 32px;
+      background: rgba(255,255,255,0.25);
+    }
+
+    /* ── PDF BUTTON ── */
+    .btn-pdf {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      margin-top: 16px;
+      padding: 14px 20px;
+      background: white;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn-pdf:active { background: var(--light-blue); }
+    .btn-pdf-icon {
+      width: 32px; height: 32px;
+      background: #e53935;
+      color: white;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 900;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: 0;
+    }
+
+    /* desktop tweak */
+    @media (min-width: 480px) {
+      body { max-width: 480px; margin: 0 auto; }
+      .hero h1 { font-size: 34px; }
+      .phone-number-main { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo Bar -->
+  <div class="logo-bar">
+    <div>
+      <div class="logo-text-main">삼성생명</div>
+      <div class="logo-text-sub">Samsung Life Insurance</div>
+    </div>
+    <div class="logo-divider"></div>
+    <div>
+      <div class="logo-text-main" style="font-size:14px;">GFC</div>
+      <div class="logo-text-sub">기업재무컨설턴트</div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-badge">✦ 지금 바로 지원 가능 ✦</div>
+    <h1>중년·퇴직자<br><span>환영합니다!</span></h1>
+    <p class="hero-sub">삼성생명 GFC 기업재무컨설턴트<br>경력보다 열정이 중요합니다</p>
+    <div class="hero-tags">
+      <span class="hero-tag">35~65세 가능</span>
+      <span class="hero-tag">남녀 모두 환영</span>
+      <span class="hero-tag">교육비 지원</span>
+      <span class="hero-tag">즉시 소득 발생</span>
+    </div>
+  </div>
+
+  <!-- Contact Hero Card -->
+  <div class="contact-hero">
+    <div class="contact-hero-top">⭐ 문의·상담 ─ 상형준 팀장 직통 ⭐</div>
+    <div class="contact-hero-body">
+      <div class="contact-name-main">삼성생명 GFC | 담당 팀장</div>
+      <div class="contact-person-main">상형준 <span>팀장</span></div>
+      <div class="phone-main">
+        <div class="phone-number-main">010-4679-4072</div>
+      </div>
+      <a href="tel:010-4679-4072" class="btn-call-main">
+        <span class="icon">📞</span>지금 전화하기
+      </a>
+      <a href="https://open.kakao.com/o/s2wsh5si" class="btn-kakao">
+        💬 카카오톡으로 문의하기 &nbsp;|&nbsp; ID: <strong>ss-gfc73</strong>
+      </a>
+      <a href="https://www.instagram.com/gfc263_shj?igsh=aG5la3ozMmw4cmI4" target="_blank" class="btn-insta">
+        📸 인스타그램 @gfc263_shj
+      </a>
+      <p class="kakao-id">전화가 부담스러우시면 문자나 카카오톡으로 편하게 연락 주세요!</p>
+    </div>
+  </div>
+
+  <!-- Benefits -->
+  <section>
+    <h2 class="section-title">합격하면 이런 혜택이!<small>교육부터 소득까지 체계적으로 지원합니다</small></h2>
+    <div class="benefit-cards">
+      <div class="benefit-card gold">
+        <div class="benefit-icon">🎉</div>
+        <div>
+          <h3>교육 10일 합격 즉시 지급</h3>
+          <p class="benefit-amount">100만원!</p>
+          <p>합격 즉시 지급 — 빠른 소득 창출 가능</p>
+        </div>
+      </div>
+      <div class="benefit-card gold">
+        <div class="benefit-icon">💰</div>
+        <div>
+          <h3>교육 이수 후 기본 수입</h3>
+          <p class="benefit-amount">월 300만원 이상!</p>
+          <p>기본만 해도 안정적인 수입 보장</p>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🍱</div>
+        <div>
+          <h3>교육 기간 중 점심 제공</h3>
+          <p>교육받는 동안 매일 점심식사를<br>무료로 제공합니다</p>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">📚</div>
+        <div>
+          <h3>1개월 전문 교육 과정</h3>
+          <p>아침 9시 ~ 오후 6시<br>체계적인 교육 후 현장 투입</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who -->
+  <section>
+    <h2 class="section-title">이런 분들 최우선 환영!<small>경력·나이·성별 관계없이 지원 가능</small></h2>
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="icon">🏢</div>
+        <h3>대기업 퇴직자</h3>
+        <p>기업 경험이<br>큰 강점이 됩니다</p>
+      </div>
+      <div class="who-card">
+        <div class="icon">📋</div>
+        <h3>명예퇴직자</h3>
+        <p>새로운 커리어를<br>시작할 기회</p>
+      </div>
+      <div class="who-card">
+        <div class="icon">👨‍💼</div>
+        <h3>남성</h3>
+        <p>~61년생까지<br>최고 대우</p>
+      </div>
+      <div class="who-card">
+        <div class="icon">👩‍💼</div>
+        <h3>여성</h3>
+        <p>~64년생까지<br>최고 대우</p>
+      </div>
+    </div>
+    <div class="age-banner">
+      <h3>연령 제한 없이 누구나!</h3>
+      <p>남녀구분 없이 <strong>35 ~ 65세</strong> 이하<br>최고 대우 · 그 외 나이도 괜찮습니다!</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section>
+    <h2 class="section-title">주요 업무 (컨설팅)<small>기업 재무 전문가로 활동합니다</small></h2>
+    <div class="service-list">
+      <div class="service-item">
+        <div class="service-num">01</div>
+        <span>기업경영(재무) 전략과 리스크관리</span>
+      </div>
+      <div class="service-item">
+        <div class="service-num">02</div>
+        <span>기업비용절감과 절세플랜</span>
+      </div>
+      <div class="service-item">
+        <div class="service-num">03</div>
+        <span>기업보장분석</span>
+      </div>
+      <div class="service-item">
+        <div class="service-num">04</div>
+        <span>기업재해보장플랜 (단체보험)</span>
+      </div>
+      <div class="service-item">
+        <div class="service-num">05</div>
+        <span>임직원 퇴직연금 플랜</span>
+      </div>
+      <div class="service-item">
+        <div class="service-num">06</div>
+        <span>주식가치평가</span>
+      </div>
+      <div class="service-item">
+        <div class="service-num">07</div>
+        <span>가업승계 플랜</span>
+      </div>
+      <div class="service-item">
+        <div class="service-num">08</div>
+        <span>CEO 플랜</span>
+      </div>
+    </div>
+    <a href="20250123GFC.pdf" target="_blank" class="btn-pdf">
+      <span class="btn-pdf-icon">PDF</span>
+      GFC 브로셔 상세 자료 보기 &rarr;
+    </a>
+  </section>
+
+  <!-- Process -->
+  <section>
+    <h2 class="section-title">채용 프로세스<small>간단한 절차로 빠르게 시작할 수 있습니다</small></h2>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-circle">1</div>
+        <div class="step-content">
+          <h3>전화·문자·카톡 문의</h3>
+          <p>상형준 팀장 010-4679-4072<br>편하신 방법으로 연락 주세요</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-circle">2</div>
+        <div class="step-content">
+          <h3>간단한 면접</h3>
+          <p>부담 없는 면접 — 경력보다 의지가 중요합니다</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-circle">3</div>
+        <div class="step-content">
+          <h3>1개월 교육 과정</h3>
+          <p>아침 9시~오후 6시, 점심 제공<br>교육비 지급!</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-circle gold">4</div>
+        <div class="step-content">
+          <h3>현장 활동 시작 · 소득 발생</h3>
+          <p>기본 300만원 이상 수입 보장<br>인생 2막을 시작하세요!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section>
+    <div class="quote-box">
+      <div class="quote-mark">"</div>
+      <p>인생 100세 시대에<br><strong>직업을 가지느냐</strong>가 아니라<br>어떻게 일하고<br><strong>누구와 같이 일하느냐</strong>가<br>가치있는 일입니다.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <h2 class="section-title">지금 바로 연락하세요<small>월 수입 및 교육 문의는 전화·문자로!</small></h2>
+    <div class="contact-cards">
+
+      <!-- Primary contact -->
+      <div class="contact-card primary">
+        <span class="contact-highlight-label">★ 주담당 팀장 ★</span>
+        <div class="contact-card-top">
+          <div class="contact-avatar">👨‍💼</div>
+          <div>
+            <div class="contact-card-name">삼성생명 GFC 팀장</div>
+            <div class="contact-card-person">상형준 <span>팀장</span></div>
+          </div>
+        </div>
+        <div class="contact-card-phone">010-4679-4072</div>
+        <a href="tel:010-4679-4072" class="btn-call-card">📞 &nbsp;전화·문자 상담</a>
+      </div>
+
+      <!-- Secondary contact -->
+      
+
+      <!-- KakaoTalk -->
+      <div style="text-align:center; padding: 4px 0 8px;">
+        <p style="color:rgba(255,255,255,0.8); font-size:14px; margin-bottom:10px;">전화가 부담스러우시면 카카오톡으로 편하게!</p>
+        <a href="https://open.kakao.com/o/s2wsh5si" style="display:inline-block; background:#FEE500; color:#3c1e1e; text-decoration:none; padding:13px 32px; border-radius:12px; font-size:15px; font-weight:800; margin-bottom:10px;">
+          💬 카카오톡 상담 &nbsp;|&nbsp; ID: ss-gfc73
+        </a>
+        <br>
+        <a href="https://www.instagram.com/gfc263_shj?igsh=aG5la3ozMmw4cmI4" target="_blank" style="display:inline-block; background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:white; text-decoration:none; padding:13px 32px; border-radius:12px; font-size:15px; font-weight:800;">
+          📸 인스타그램 @gfc263_shj
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Fixed Bottom Bar -->
+  <div class="bottom-bar">
+    <div class="bottom-bar-info">
+      <div class="bottom-bar-label">주담당 · 즉시 상담</div>
+      <div class="bottom-bar-name">상형준 팀장 &nbsp;010-4679-4072</div>
+    </div>
+    <a href="tel:010-4679-4072" class="bottom-bar-btn">
+      📞 전화하기
+    </a>
+  </div>
+
+</body>
+</html>
